@@ -57,5 +57,5 @@ From the repository root, install the dependencies and run the test suite:
 
 ```
 python -m pip install -r requirements.txt
-python -m unittest discover -s tests -v
+python -m pytest tests
 ```
